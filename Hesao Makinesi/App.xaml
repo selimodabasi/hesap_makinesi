@@ -1,0 +1,19 @@
+﻿<Application x:Class="Hesap_Makinesi.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="BackgroundBrush" Color="#FF0E0F11"/>
+        <SolidColorBrush x:Key="ForegroundBrush" Color="#FFF1F1F1"/>
+        <SolidColorBrush x:Key="CardBrush" Color="#FF151619"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="#FFD4AF37"/>
+        <Style x:Key="PrimaryButton" TargetType="Button">
+            <Setter Property="Padding" Value="8,6"/>
+            <Setter Property="Margin" Value="4"/>
+            <Setter Property="Background" Value="{DynamicResource CardBrush}"/>
+            <Setter Property="Foreground" Value="{DynamicResource ForegroundBrush}"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+    </Application.Resources>
+</Application>

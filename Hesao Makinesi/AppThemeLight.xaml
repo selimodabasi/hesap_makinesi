@@ -1,0 +1,12 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="BgColor">#FFFFFFFF</Color>
+    <Color x:Key="FgColor">#FF111111</Color>
+    <Color x:Key="CardColor">#FFF6F6F6</Color>
+    <Color x:Key="AccentColor">#FFD4AF37</Color>
+
+    <SolidColorBrush x:Key="BackgroundBrush" Color="{StaticResource BgColor}"/>
+    <SolidColorBrush x:Key="ForegroundBrush" Color="{StaticResource FgColor}"/>
+    <SolidColorBrush x:Key="CardBrush" Color="{StaticResource CardColor}"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}"/>
+</ResourceDictionary>
